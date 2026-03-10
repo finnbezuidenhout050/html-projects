@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+       <title>tables</title>
+    </head>
+    <body>
+        <table border="5">
+        <tr>
+            <th>name</th>
+            <th>date of birth</th>
+            <th>male or female</th>
+        </tr>
+        <tr>
+            <td>Nicholas</td>
+            <td>none</td>
+            <td>male</td>
+        </tr>
+    </table>
+    </body>
+</html
+
